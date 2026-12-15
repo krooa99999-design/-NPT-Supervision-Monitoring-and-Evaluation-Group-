@@ -3,6 +3,10 @@
  "sub": "สำนักงานเขตพื้นที่การศึกษามัธยมศึกษานครปฐม",
  "banners": [
   {
+   "url": "images/mxogt9cr1a3i.jpg",
+   "title": ""
+  },
+  {
    "url": "images/mxogq43mbqho.jpg",
    "title": ""
   },
@@ -1287,6 +1291,14 @@
     {
      "text": "หอภาพยนตร์ (องค์การมหาชน)",
      "photo": "images/mxogq5q6pvfn.jpg"
+    },
+    {
+     "text": "ศูนย์นวัตกรรมดนตรีเอเชียอุษาคเนย์ วิทยาลัยดุริยางคศิลป์ ม.มหิดล",
+     "photo": "images/mxogtb1rf9gf.jpg"
+    },
+    {
+     "text": "",
+     "photo": ""
     }
    ]
   }
