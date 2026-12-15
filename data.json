@@ -3,6 +3,10 @@
  "sub": "สำนักงานเขตพื้นที่การศึกษามัธยมศึกษานครปฐม",
  "banners": [
   {
+   "url": "images/mxogy8119yf5.jpg",
+   "title": ""
+  },
+  {
    "url": "images/mxogt9cr1a3i.jpg",
    "title": ""
   },
@@ -1303,6 +1307,14 @@
     {
      "text": "The Tang Chang Private Museum (พิพิธภัณฑ์จ่าง แซ่ตั้ง)",
      "photo": "images/mxogve2ap7ft.jpg"
+    },
+    {
+     "text": "พิพิธภัณฑสถานแห่งชาติ พระปฐมเจดีย์",
+     "photo": "images/mxogy9o8et0a.jpg"
+    },
+    {
+     "text": "พิพิธภัณฑ์หุ่นขี้ผึ้งไทย",
+     "photo": "images/mxogyaq6i891.jpg"
     }
    ]
   }
